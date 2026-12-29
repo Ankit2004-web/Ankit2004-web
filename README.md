@@ -15,9 +15,8 @@
 
 <br />
 
-[![Newmark](https://img.shields.io/badge/IT_Associate_Trainee-Newmark-0A2A66?style=flat-square&logo=microsoft&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
-[![Dates](https://img.shields.io/badge/May_2026-Dec_2026-0A2A66?style=flat-square&logo=calendar&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
-[![Location](https://img.shields.io/badge/Kolkata,_West_Bengal-India-0A2A66?style=flat-square&logo=googlemaps&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
+[![Newmark](https://img.shields.io/badge/IT_Associate_Trainee-Newmark_%C2%B7_May_2026_%E2%80%93_Dec_2026-0A2A66?style=flat-square&logo=microsoft&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
+[![Location](https://img.shields.io/badge/Kolkata,_West_Bengal,_India-Location-0A2A66?style=flat-square&logo=googlemaps&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
 [![KIIT](https://img.shields.io/badge/KIIT_CSE-CGPA_9.09-0A2A66?style=flat-square&logo=academia&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
 
 </div>
