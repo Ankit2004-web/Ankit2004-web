@@ -16,7 +16,8 @@
 <br />
 
 [![Newmark](https://img.shields.io/badge/IT_Associate_Trainee-Newmark-0A2A66?style=flat-square&logo=microsoft&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
-[![Location](https://img.shields.io/badge/Hyderabad-India-0A2A66?style=flat-square&logo=googlemaps&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
+[![Dates](https://img.shields.io/badge/May_2026-Dec_2026-0A2A66?style=flat-square&logo=calendar&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
+[![Location](https://img.shields.io/badge/Kolkata,_West_Bengal-India-0A2A66?style=flat-square&logo=googlemaps&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
 [![KIIT](https://img.shields.io/badge/KIIT_CSE-CGPA_9.09-0A2A66?style=flat-square&logo=academia&logoColor=1EA7FF)](https://ankit-portfolio-iota-one.vercel.app/)
 
 </div>
@@ -29,7 +30,7 @@
 <tr>
 <td width="62%" valign="top">
 
-Full-stack developer and **IT Associate Trainee at Newmark** in Hyderabad. I build production systems with **React**, **ASP.NET Core**, and **SQL Server**, and ship my own work in **Next.js** and **Python**.
+Full-stack developer and **IT Associate Trainee at Newmark** from **May 2026 to Dec 2026**, based in **Kolkata, West Bengal, India**. I build production systems with **React**, **ASP.NET Core**, and **SQL Server**, and ship my own work in **Next.js** and **Python**.
 
 That includes [Velune](https://ankit-portfolio-iota-one.vercel.app/), a private birthday opened from one link, [CipherLink](https://ankit-portfolio-iota-one.vercel.app/), a messenger that stores every chat as ciphertext, and an [Arduino alarm](https://ankit-portfolio-iota-one.vercel.app/) that notices when a driver stops blinking. See the full lineup on my [portfolio](https://ankit-portfolio-iota-one.vercel.app/).
 
@@ -111,11 +112,11 @@ Same lineup as the [live portfolio](https://ankit-portfolio-iota-one.vercel.app/
 
 <br /><br />
 
-<a href="https://velune-iyco.onrender.com">
+<a href="https://ankit-portfolio-iota-one.vercel.app/">
   <img src="assets/projects/04-velune.png" alt="Velune" width="100%" />
 </a>
 
-[Live demo](https://velune-iyco.onrender.com) · [Source](https://github.com/Ankit2004-web/velune) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
+[Source](https://github.com/Ankit2004-web/velune) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
 
 <br /><br />
 

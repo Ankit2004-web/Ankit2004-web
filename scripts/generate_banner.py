@@ -107,8 +107,8 @@ def main() -> None:
         font=small_font,
         fill=MUTED,
     )
-    draw.rounded_rectangle((120, 276, 560, 318), radius=21, fill=(7, 24, 64), outline=ACCENT, width=2)
-    draw.text((142, 286), "Newmark   ·   Hyderabad   ·   KIIT CSE", font=small_font, fill=LIGHT)
+    draw.rounded_rectangle((120, 276, 700, 318), radius=21, fill=(7, 24, 64), outline=ACCENT, width=2)
+    draw.text((142, 286), "Newmark  ·  May 2026 – Dec 2026  ·  Kolkata", font=small_font, fill=LIGHT)
 
     avatar_size = AVATAR_SIZE
     avatar = circular_avatar(profile_path, avatar_size)
