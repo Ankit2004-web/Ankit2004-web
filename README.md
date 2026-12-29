@@ -31,7 +31,7 @@
 
 Full-stack developer and **IT Associate Trainee at Newmark** in Hyderabad. I build production systems with **React**, **ASP.NET Core**, and **SQL Server**, and ship my own work in **Next.js** and **Python**.
 
-That includes **Velune**, a private birthday opened from one link, **CipherLink**, a messenger that stores every chat as ciphertext, and an **Arduino alarm** that notices when a driver stops blinking.
+That includes [Velune](https://ankit-portfolio-iota-one.vercel.app/), a private birthday opened from one link, [CipherLink](https://ankit-portfolio-iota-one.vercel.app/), a messenger that stores every chat as ciphertext, and an [Arduino alarm](https://ankit-portfolio-iota-one.vercel.app/) that notices when a driver stops blinking. See the full lineup on my [portfolio](https://ankit-portfolio-iota-one.vercel.app/).
 
 I care about clean architecture, role-based security, and code a team can still change six months later.
 
@@ -87,35 +87,35 @@ Same lineup as the [live portfolio](https://ankit-portfolio-iota-one.vercel.app/
 
 <br /><br />
 
-<a href="https://niia-26-wfi.azurewebsites.net/">
+<a href="https://wfims-web.onrender.com/">
   <img src="assets/projects/01-wfims.png" alt="Workforce Intelligence" width="100%" />
 </a>
 
-[Live demo](https://niia-26-wfi.azurewebsites.net/) · [Source](https://github.com/Ankit2004-web/Workforce-Intelligence-Attendance-Management-System)
-
-<br /><br />
-
-<a href="https://velune-iyco.onrender.com">
-  <img src="assets/projects/02-velune.png" alt="Velune" width="100%" />
-</a>
-
-[Live demo](https://velune-iyco.onrender.com) · Private repository
+[Live demo](https://wfims-web.onrender.com/) · [Source](https://github.com/Ankit2004-web/Workforce-Intelligence-Attendance-Management-System) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
 
 <br /><br />
 
 <a href="https://railyatra-72z5.onrender.com">
-  <img src="assets/projects/03-railyatra.png" alt="Railyatra" width="100%" />
+  <img src="assets/projects/02-railyatra.png" alt="Railyatra" width="100%" />
 </a>
 
-[Live demo](https://railyatra-72z5.onrender.com) · [Source](https://github.com/Ankit2004-web/RailYatra)
+[Live demo](https://railyatra-72z5.onrender.com) · [Source](https://github.com/Ankit2004-web/RailYatra) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
 
 <br /><br />
 
 <a href="https://anti-sleep-alarm-tawny.vercel.app/">
-  <img src="assets/projects/04-anti-sleep.png" alt="Anti Sleep Alarm" width="100%" />
+  <img src="assets/projects/03-anti-sleep.png" alt="Anti Sleep Alarm" width="100%" />
 </a>
 
-[Live demo](https://anti-sleep-alarm-tawny.vercel.app/) · [Source](https://github.com/Ankit2004-web/anti-sleep-alarm)
+[Live demo](https://anti-sleep-alarm-tawny.vercel.app/) · [Source](https://github.com/Ankit2004-web/anti-sleep-alarm) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
+
+<br /><br />
+
+<a href="https://velune-iyco.onrender.com">
+  <img src="assets/projects/04-velune.png" alt="Velune" width="100%" />
+</a>
+
+[Live demo](https://velune-iyco.onrender.com) · [Source](https://github.com/Ankit2004-web/velune) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
 
 <br /><br />
 
@@ -123,7 +123,7 @@ Same lineup as the [live portfolio](https://ankit-portfolio-iota-one.vercel.app/
   <img src="assets/projects/05-cipherlink.png" alt="CipherLink" width="100%" />
 </a>
 
-[Source](https://github.com/Ankit2004-web/CipherLink)
+[Source](https://github.com/Ankit2004-web/CipherLink) · [Portfolio](https://ankit-portfolio-iota-one.vercel.app/)
 
 <br /><br />
 
